@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="{%url 'add' %}"><button>Add</button></a>
+    {% for product in products %}
+    <h2>{{product.id}}</h2>
+    <h2>{{product.title}}</h2>
+    <h2>{{product.description}}</h2>
+    <h2>{{product.price}}</h2>
+
+    <a href="{%url 'delete' product.id%}"><button>Delete</button></a>
+    <a href="{%url 'update' product.id%}"><button>Update</button></a>
+    <a href="{%url 'get_id' product.id%}"><button>Details</button></a>
+    {%endfor%}
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% for activity in activitylogs %}
+    <h2>{{activity.id}}</h2>
+    <h2>{{activity.user}}</h2>
+    <h2>{{activity.activity}}</h2>
+    <h2>{{activity.title}}</h2>
+    {%endfor%}
+</body>
+</html>
